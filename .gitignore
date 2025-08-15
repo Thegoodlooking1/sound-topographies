@@ -1,0 +1,29 @@
+# Node / Vite
+node_modules/
+dist/
+.eslintcache
+*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Media (optional – keep repo lightweight; store big assets elsewhere)
+audio/**/*.wav
+audio/**/*.mp3
+documentation/**/*.mp4
+documentation/**/*.mov
+screenshots/**/*.png
+screenshots/**/*.jpg
+
+# Env/keys (never commit secrets)
+.env
+.env.*
